@@ -1,0 +1,12 @@
+<?php
+Class socio {
+    public $socio;
+    public $nombre;
+    public $finalidad;
+    public function {
+        $this->socio = $socio;
+        $this->nombre = $nombre;
+        $this->finalidad = $finalidad;
+        return "estos son los socios " 
+    }
+}

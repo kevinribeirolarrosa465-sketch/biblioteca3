@@ -1,0 +1,13 @@
+<?php
+Class prestamo {
+    public $socio;
+    public $nombre;
+    public $finalidad;
+    public function {
+        $this->prestamo =$prestamo;
+        $this->nombre = $nombre;
+        $this->finalidad = $finalidad;
+        return "estos son los socios " 
+    }
+    
+}
